@@ -1,0 +1,284 @@
+{
+  "date": "2026-11-14",
+  "title": "The Glow in the Deep",
+  "titleZh": "深海之光",
+  "url": "",
+  "paragraphs": [
+    {
+      "en": "In the summer of 2026, a team of marine biologists set sail for the Pacific Ocean. Their mission was to explore the deep sea, a vast and mysterious world where sunlight never reaches. Equipped with a remotely operated vehicle, they descended into the darkness, hoping to capture images of creatures rarely seen by human eyes.",
+      "zh": "2026年夏天，一支海洋生物学家团队启航前往太平洋。他们的任务是探索深海——一个阳光永远无法到达的广阔而神秘的世界。他们装备着一台遥控潜水器，潜入黑暗之中，希望捕捉到人类极少见到的生物影像。",
+      "vocabulary": [
+        {
+          "word": "mission",
+          "phonetic": "/ˈmɪʃən/",
+          "meaning": "n. 任务；使命",
+          "example": "The mission was to collect samples from the ocean floor.",
+          "derivatives": "carry out a mission 执行任务；complete a mission 完成任务；on a mission 执行任务中"
+        },
+        {
+          "word": "descend",
+          "phonetic": "/dɪˈsend/",
+          "meaning": "v. 下降；下去",
+          "example": "The submarine descended to a depth of 1,000 meters.",
+          "derivatives": "descend (v.) → descent (n.) → descendant (n.) → descending (adj.)"
+        },
+        {
+          "word": "capture",
+          "phonetic": "/ˈkæptʃə(r)/",
+          "meaning": "v. 捕捉；拍摄",
+          "example": "The photographer captured the beauty of the sunset.",
+          "derivatives": "capture (v./n.) → captive (n./adj.) → captivity (n.)"
+        }
+      ],
+      "difficult_sentences": [
+        {
+          "en": "Equipped with a remotely operated vehicle, they descended into the darkness, hoping to capture images of creatures rarely seen by human eyes.",
+          "zh": "他们装备着一台遥控潜水器，潜入黑暗之中，希望捕捉到人类极少见到的生物影像。",
+          "grammar": "过去分词短语 Equipped with... 作状语，表示状态或条件；现在分词短语 hoping to... 作伴随状语；rarely seen by human eyes 是过去分词短语作后置定语，修饰 creatures。",
+          "pattern": "Equipped with ..., subject + verb ..., hoping to ...",
+          "note": "过去分词短语作状语时，其逻辑主语应与主句主语一致。此处 equipped 的逻辑主语是 they，表示“被装备”。"
+        }
+      ],
+      "chunks": [
+        {
+          "en": "In the summer of 2026",
+          "zh": "2026年夏天",
+          "function": "时间状语"
+        },
+        {
+          "en": "a team of marine biologists",
+          "zh": "一支海洋生物学家团队",
+          "function": "主语"
+        },
+        {
+          "en": "set sail for the Pacific Ocean",
+          "zh": "启航前往太平洋",
+          "function": "谓语+宾语"
+        },
+        {
+          "en": "a vast and mysterious world where sunlight never reaches",
+          "zh": "一个阳光永远无法到达的广阔而神秘的世界",
+          "function": "同位语"
+        }
+      ],
+      "grammar_analysis": {
+        "points": [
+          {
+            "structure": "过去分词短语作状语",
+            "explanation": "过去分词短语可表示被动、完成或状态，作状语时说明主句主语的情况。",
+            "example_sentence": "Equipped with a remotely operated vehicle, they descended into the darkness...",
+            "common_mistake": "❌ Equipping with a remotely operated vehicle, they descended... → ✅ Equipped with a remotely operated vehicle, they descended...",
+            "contrast": "现在分词短语作状语表示主动、进行；过去分词表示被动、完成。例如：Hearing the news, he jumped.（主动） vs. Seen from the hill, the city looks beautiful.（被动）"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Suddenly, a faint blue light appeared on the screen. It was a small fish, no longer than a finger, swimming gracefully. As the vehicle's lights dimmed, the fish began to glow in a rhythmic pattern: three quick flashes, then a pause, then two slow pulses. The scientists watched in amazement as the creature repeated this sequence, as if sending a coded message.",
+      "zh": "突然，屏幕上出现了一道微弱的蓝光。那是一条小鱼，不过手指长，优雅地游动着。当潜水器的灯光变暗时，这条鱼开始有节奏地发光：三次快速闪烁，然后暂停，接着两次缓慢的脉冲。科学家们惊奇地看着这个生物重复这一序列，仿佛在发送编码信息。",
+      "vocabulary": [
+        {
+          "word": "faint",
+          "phonetic": "/feɪnt/",
+          "meaning": "adj. 微弱的；模糊的",
+          "example": "There was a faint smell of coffee in the room.",
+          "derivatives": "faint (adj./v.) → faintly (adv.) → faintness (n.)"
+        },
+        {
+          "word": "rhythmic",
+          "phonetic": "/ˈrɪðmɪk/",
+          "meaning": "adj. 有节奏的",
+          "example": "The rhythmic sound of the waves helped her relax.",
+          "derivatives": "rhythm (n.) → rhythmic (adj.) → rhythmically (adv.)"
+        },
+        {
+          "word": "sequence",
+          "phonetic": "/ˈsiːkwəns/",
+          "meaning": "n. 顺序；序列",
+          "example": "The sequence of events was clear from the video.",
+          "derivatives": "sequence (n.) → sequential (adj.) → sequentially (adv.)"
+        }
+      ],
+      "difficult_sentences": [
+        {
+          "en": "As the vehicle's lights dimmed, the fish began to glow in a rhythmic pattern: three quick flashes, then a pause, then two slow pulses.",
+          "zh": "当潜水器的灯光变暗时，这条鱼开始有节奏地发光：三次快速闪烁，然后暂停，接着两次缓慢的脉冲。",
+          "grammar": "As 引导时间状语从句，表示“随着”；冒号后列举具体内容，解释 pattern。",
+          "pattern": "As + clause, subject + verb + in a ... pattern: ...",
+          "note": "as 表示“随着”，强调两个动作同时发生或一个随另一个变化。冒号常用于列举或解释。"
+        }
+      ],
+      "chunks": [
+        {
+          "en": "Suddenly",
+          "zh": "突然",
+          "function": "状语"
+        },
+        {
+          "en": "a faint blue light appeared on the screen",
+          "zh": "屏幕上出现了一道微弱的蓝光",
+          "function": "主句"
+        },
+        {
+          "en": "As the vehicle's lights dimmed",
+          "zh": "当潜水器的灯光变暗时",
+          "function": "时间状语从句"
+        },
+        {
+          "en": "the fish began to glow in a rhythmic pattern",
+          "zh": "这条鱼开始有节奏地发光",
+          "function": "主句"
+        }
+      ],
+      "grammar_analysis": {
+        "points": [
+          {
+            "structure": "as 引导的时间状语从句",
+            "explanation": "as 表示“当……时；随着……”，强调主从句动作同时进行或伴随发生。",
+            "example_sentence": "As the vehicle's lights dimmed, the fish began to glow...",
+            "common_mistake": "❌ As the vehicle's lights dimmed, the fish begins to glow. → ✅ As the vehicle's lights dimmed, the fish began to glow.",
+            "contrast": "as, when, while 都可引导时间状语从句。as 强调同时或伴随；when 可指时间点或时间段；while 强调持续性，常与进行时连用。"
+          }
+        ]
+      }
+    },
+    {
+      "en": "Back in the laboratory, the team analysed the video recordings. They discovered that the flashes were produced by special light organs called photophores. By comparing the patterns with those of other deep-sea species, they concluded that the fish was using the light not for hunting, but for communication. Such elaborate signalling had never been observed in this type of fish before.",
+      "zh": "回到实验室后，团队分析了录像。他们发现这些闪光是由称为发光器的特殊发光器官产生的。通过将这些图案与其他深海物种的图案进行比较，他们得出结论：这种鱼使用光不是为了捕猎，而是为了交流。在此之前，从未在这种鱼身上观察到如此复杂的信号传递。",
+      "vocabulary": [
+        {
+          "word": "analyse",
+          "phonetic": "/ˈænəlaɪz/",
+          "meaning": "v. 分析",
+          "example": "Scientists analyse data to find patterns.",
+          "derivatives": "analyse (v.) → analysis (n.) → analyst (n.) → analytical (adj.)"
+        },
+        {
+          "word": "photophore",
+          "phonetic": "/ˈfəʊtəfɔː(r)/",
+          "meaning": "n. 发光器（发光的器官）",
+          "example": "Photophores are common in deep-sea creatures.",
+          "derivatives": "light organ 发光器官；bioluminescent organ 生物发光器官"
+        },
+        {
+          "word": "elaborate",
+          "phonetic": "/ɪˈlæbərət/",
+          "meaning": "adj. 复杂的；精细的",
+          "example": "The spider spun an elaborate web.",
+          "derivatives": "elaborate (adj./v.) → elaborately (adv.) → elaboration (n.)"
+        }
+      ],
+      "difficult_sentences": [
+        {
+          "en": "By comparing the patterns with those of other deep-sea species, they concluded that the fish was using the light not for hunting, but for communication.",
+          "zh": "通过将这些图案与其他深海物种的图案进行比较，他们得出结论：这种鱼使用光不是为了捕猎，而是为了交流。",
+          "grammar": "By + 动名词短语作方式状语；that 引导宾语从句；not... but... 连接两个并列的介词短语，表示“不是……而是……”。",
+          "pattern": "By doing ..., subject + verb + that ... not ... but ...",
+          "note": "by + doing 表示方式；not...but... 连接两个并列成分，注意结构对称。those 指代 patterns。"
+        }
+      ],
+      "chunks": [
+        {
+          "en": "Back in the laboratory",
+          "zh": "回到实验室后",
+          "function": "地点状语"
+        },
+        {
+          "en": "the team analysed the video recordings",
+          "zh": "团队分析了录像",
+          "function": "主句"
+        },
+        {
+          "en": "By comparing the patterns with those of other deep-sea species",
+          "zh": "通过将这些图案与其他深海物种的图案进行比较",
+          "function": "方式状语"
+        },
+        {
+          "en": "they concluded that the fish was using the light not for hunting, but for communication",
+          "zh": "他们得出结论：这种鱼使用光不是为了捕猎，而是为了交流",
+          "function": "主句（含宾语从句）"
+        }
+      ],
+      "grammar_analysis": {
+        "points": [
+          {
+            "structure": "not... but... 并列结构",
+            "explanation": "用于否定前者，肯定后者，连接两个并列成分（可以是名词、介词短语、动词不定式等）。",
+            "example_sentence": "...the fish was using the light not for hunting, but for communication.",
+            "common_mistake": "❌ ... not for hunting, but communication. → ✅ ... not for hunting, but for communication.",
+            "contrast": "not... but... 否定一个肯定另一个；not only... but also... 表示“不仅……而且……”，强调两者都成立。"
+          }
+        ]
+      }
+    },
+    {
+      "en": "This discovery offers a rare glimpse into the hidden lives of deep-sea creatures. It suggests that bioluminescence may be a far more complex language than we ever imagined. As scientists continue to explore the ocean's depths, who knows what other secrets will be revealed? Each new finding reminds us of how much remains to be discovered on our own planet.",
+      "zh": "这��发现为了解深海生物的隐秘生活提供了一个难得的窗口。它表明，生物发光可能是一种远比我们想象中更为复杂的语言。随着科学家继续探索海洋深处，谁知道还会揭示出什么其他秘密呢？每一个新发现都提醒我们，在地球上还有多少事物有待发现。",
+      "vocabulary": [
+        {
+          "word": "glimpse",
+          "phonetic": "/ɡlɪmps/",
+          "meaning": "n. 一瞥；短暂的感受",
+          "example": "She caught a glimpse of the famous actor.",
+          "derivatives": "catch a glimpse of 瞥见；a glimpse into 对……的一瞥"
+        },
+        {
+          "word": "bioluminescence",
+          "phonetic": "/ˌbaɪəʊluːmɪˈnesns/",
+          "meaning": "n. 生物发光",
+          "example": "Bioluminescence is common in marine animals.",
+          "derivatives": "bioluminescent (adj.) → bioluminescence (n.) → luminescence (n.) → luminous (adj.)"
+        },
+        {
+          "word": "reveal",
+          "phonetic": "/rɪˈviːl/",
+          "meaning": "v. 揭示；透露",
+          "example": "The report revealed serious problems.",
+          "derivatives": "reveal (v.) → revelation (n.) → revealing (adj.)"
+        }
+      ],
+      "difficult_sentences": [
+        {
+          "en": "As scientists continue to explore the ocean's depths, who knows what other secrets will be revealed?",
+          "zh": "随着科学家继续探索海洋深处，谁知道还会揭示出什么其他秘密呢？",
+          "grammar": "As 引导时间状语从句；who knows 后接 what 引导的宾语从句，宾语从句用陈述语序。",
+          "pattern": "As + clause, who knows + wh-clause?",
+          "note": "as 表示“随着”；who knows 是修辞性问句，表示不确定；宾语从句中不要用疑问语序。"
+        }
+      ],
+      "chunks": [
+        {
+          "en": "This discovery offers a rare glimpse into the hidden lives of deep-sea creatures",
+          "zh": "这一发现为了解深海生物的隐秘生活提供了一个难得的窗口",
+          "function": "主句"
+        },
+        {
+          "en": "It suggests that bioluminescence may be a far more complex language than we ever imagined",
+          "zh": "它表明，生物发光可能是一种远比我们想象中更为复杂的语言",
+          "function": "主句（含宾语从句）"
+        },
+        {
+          "en": "As scientists continue to explore the ocean's depths",
+          "zh": "随着科学家继续探索海洋深处",
+          "function": "时间状语从句"
+        },
+        {
+          "en": "who knows what other secrets will be revealed?",
+          "zh": "谁知道还会揭示出什么其他秘密呢？",
+          "function": "主句（疑问句）"
+        }
+      ],
+      "grammar_analysis": {
+        "points": [
+          {
+            "structure": "宾语从句 (how much remains to be discovered)",
+            "explanation": "how much 引导宾语从句，作介词 of 的宾语；remains to be discovered 是不定式的被动形式，表示“有待被发现”。",
+            "example_sentence": "Each new finding reminds us of how much remains to be discovered on our own planet.",
+            "common_mistake": "❌ ... how much remains to discover → ✅ ... how much remains to be discovered",
+            "contrast": "remain to do 主语是动作执行者；remain to be done 主语是动作承受者。如：He remains to complete the task. vs. Much remains to be done."
+          }
+        ]
+      }
+    }
+  ]
+}
