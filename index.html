@@ -768,6 +768,9 @@ input, textarea, select {
 // 多源数据加载（国内访问 GitHub CDN 不稳定，依次尝试多个源）
 
 const EMBEDDED_DATES_MAP = {
+  "2026-12-04": [
+    {"id":"2026-12-04","title":"The Trade That Takes Time","titleZh":"需要时间打磨的手艺"}
+  ],
   "2026-11-14": [
     {"id":"2026-11-14","title":"The Glow in the Deep","titleZh":"深海之光"}
   ],
@@ -961,7 +964,8 @@ const EMBEDDED_ARTICLE_IDS = [
     "2026-10-27",
     "2026-11-03",
     "2026-11-05",
-    "2026-11-14"
+    "2026-11-14",
+    "2026-12-04"
   ];
 
 // ===== 嵌入式全部文章数据（零网络请求，即时加载） =====
@@ -14232,6 +14236,310 @@ const EMBEDDED_ARTICLES = {
                         "example_sentence": "Each new finding reminds us of how much remains to be discovered on our own planet.",
                         "common_mistake": "❌ ... how much remains to discover → ✅ ... how much remains to be discovered",
                         "contrast": "remain to do 主语是动作执行者；remain to be done 主语是动作承受者。如：He remains to complete the task. vs. Much remains to be done."
+                    }
+                ]
+            }
+        }
+    ]
+},
+  "2026-12-04": {
+    "date": "2026-12-04",
+    "title": "The Trade That Takes Time",
+    "titleZh": "需要时间打磨的手艺",
+    "url": "",
+    "paragraphs": [
+        {
+            "en": "When I first met Harold Finch, he had already changed his job eleven times. Each new position promised brighter prospects, and each, within a year, had quietly disappointed him. He collected business cards the way other men collect stamps. 'I am still looking for the right work,' he would say, though nobody had ever asked him what the right work might be.",
+            "zh": "我第一次见到哈罗德·芬奇时，他已经换过十一次工作了。每一份新职位都许诺着更光明的前景，而每一份都在一年之内悄然让他失望。他收集名片，就像别人收集邮票一样。他总说：“我还在寻找合适的工作。”尽管从来没有人问过他，合适的工作究竟是什么样子。",
+            "vocabulary": [
+                {
+                    "word": "prospects",
+                    "phonetic": "/ˈprɒspekts/",
+                    "meaning": "n. 前景；前途（常用复数）",
+                    "example": "The prospects for young engineers in this city have improved greatly.",
+                    "derivatives": "prospect (n.) 前景 → prospective (adj.) 潜在的；未来的 → prospectively (adv.) 潜在地"
+                },
+                {
+                    "word": "disappoint",
+                    "phonetic": "/ˌdɪsəˈpɔɪnt/",
+                    "meaning": "v. 使失望；使落空",
+                    "example": "The new manager disappointed no one; he was patient and fair.",
+                    "derivatives": "disappoint (v.) → disappointment (n.) 失望 → disappointed (adj.) 感到失望的 → disappointing (adj.) 令人失望的"
+                },
+                {
+                    "word": "collect",
+                    "phonetic": "/kəˈlekt/",
+                    "meaning": "v. 收集；收藏",
+                    "example": "My uncle has collected old maps since he was a boy.",
+                    "derivatives": "collect (v.) → collection (n.) 收藏品 → collector (n.) 收藏家 → collective (adj.) 集体的"
+                }
+            ],
+            "difficult_sentences": [
+                {
+                    "en": "Each new position promised brighter prospects, and each, within a year, had quietly disappointed him.",
+                    "zh": "每一份新职位都许诺着更光明的前景，而每一份都在一年之内悄然让他失望。",
+                    "grammar": "由 and 连接的并列句。第一个分句用一般过去时 promised，陈述当时的情况；第二个分句的主语 each 是代词，指代 each new position，谓语用单数 had disappointed，为过去完成时，强调“在换下一份工作之前”已经发生的失望。within a year 是插入的时间状语，用逗号隔开，使句子节奏舒缓。",
+                    "pattern": "Each X promised ..., and each, within a year, had ... （每一……都许诺……，而每一……都在一年之内……）",
+                    "note": "each 作主语时谓语动词用单数，这是中国学生常忽略的一点。插入状语（within a year）前后加逗号，是英文书面语求得平衡与节奏的常见手段，写作时可模仿。"
+                }
+            ],
+            "chunks": [
+                {
+                    "en": "When I first met Harold Finch",
+                    "zh": "当我第一次见到哈罗德·芬奇时",
+                    "function": "时间状语从句"
+                },
+                {
+                    "en": "he had already changed his job eleven times",
+                    "zh": "他已经换过十一次工作",
+                    "function": "主句（主语 + 谓语 + 宾语）"
+                },
+                {
+                    "en": "Each new position promised brighter prospects",
+                    "zh": "每一份新职位都许诺着更光明的前景",
+                    "function": "并列分句（主语 + 谓语 + 宾语）"
+                },
+                {
+                    "en": "and each, within a year, had quietly disappointed him",
+                    "zh": "而每一份都在一年之内悄然让他失望",
+                    "function": "并列分句（含插入的时间状语）"
+                },
+                {
+                    "en": "though nobody had ever asked him what the right work might be",
+                    "zh": "尽管从来没有人问过他合适的工作是什么",
+                    "function": "让步状语从句（内含宾语从句）"
+                }
+            ],
+            "grammar_analysis": {
+                "points": [
+                    {
+                        "structure": "过去完成时",
+                        "explanation": "过去完成时（had + 过去分词）表示“过去的过去”，即以过去某一时刻为基点，在此之前已完成的动作。本段以“我第一次见到他”为基点，换十一次工作发生在此前，故用 had already changed。",
+                        "example_sentence": "When I first met Harold Finch, he had already changed his job eleven times.",
+                        "common_mistake": "❌ When I met him, he already changed his job eleven times. → ✅ When I met him, he had already changed his job eleven times.",
+                        "contrast": "一般过去时只叙述过去发生的事；过去完成时则交代“在另一件过去的事之前”已发生，常与 when、by the time、before 等引导的从句呼应。"
+                    }
+                ]
+            }
+        },
+        {
+            "en": "Then, on a rainy afternoon, he found himself in a small workshop behind the market, watching an old carpenter fit two pieces of oak together without a single nail. The man had made the same joints for forty years. 'A trade,' he told Harold, 'is not something you find. It is something you build, and the building takes time.'",
+            "zh": "后来，在一个下雨的下午，他发现自己置身于市场后面的一间小作坊里，看着一位老木匠不用一根钉子就把两块橡木拼合在一起。这位老人做同样的榫接已经做了四十年。“一门手艺，”他对哈罗德说，“不是你去找到的东西，而是你去建造的东西，而建造需要时间。”",
+            "vocabulary": [
+                {
+                    "word": "workshop",
+                    "phonetic": "/ˈwɜːkʃɒp/",
+                    "meaning": "n. 作坊；车间；研讨会",
+                    "example": "The workshop smelled of sawdust and warm varnish.",
+                    "derivatives": "workshop (n.) → work (n./v.) 工作 → shop floor (n.) 生产车间；常搭配：a repair workshop 修理厂、hold a workshop 举办研讨会"
+                },
+                {
+                    "word": "trade",
+                    "phonetic": "/treɪd/",
+                    "meaning": "n. 手艺；行业；贸易 v. 交易",
+                    "example": "He learned his trade from his father, not from a book.",
+                    "derivatives": "trade (n./v.) → trader (n.) 商人 → trading (n.) 贸易 → tradesman (n.) 手艺人；常搭配：learn a trade 学一门手艺、by trade 就职业而言"
+                },
+                {
+                    "word": "fit",
+                    "phonetic": "/fɪt/",
+                    "meaning": "v. 安装；使吻合 adj. 合适的",
+                    "example": "The carpenter fitted the door so neatly that it closed without a sound.",
+                    "derivatives": "fit (v./adj.) → fitting (adj.) 恰当的 → fitted (adj.) 定制的 → fitness (n.) 适合；健康"
+                }
+            ],
+            "difficult_sentences": [
+                {
+                    "en": "Then, on a rainy afternoon, he found himself in a small workshop behind the market, watching an old carpenter fit two pieces of oak together without a single nail.",
+                    "zh": "后来，在一个下雨的下午，他发现自己置身于市场后面的一间小作坊里，看着一位老木匠不用一根钉子就把两块橡木拼合在一起。",
+                    "grammar": "主句是 he found himself in a small workshop（find oneself + 介词短语，表示“不知不觉身处某地”）；watching 引导的现在��词短语作伴随状语，其逻辑主语与主句主语 he 一致；watch sb. do sth. 用不带 to 的不定式，强调看到动作的整个过程。",
+                    "pattern": "find oneself + 地点状语 + doing sth.（发现自己身处某地，正在做某事）",
+                    "note": "分词短语作状语时，其逻辑主语必须与主句主语一致，否则就成了“垂悬分词”。另外注意 watch/see/hear sb. do sth.（看见全过程）与 doing sth.（看见正在进行的片段）的区别。"
+                }
+            ],
+            "chunks": [
+                {
+                    "en": "Then, on a rainy afternoon, he found himself in a small workshop behind the market",
+                    "zh": "后来，在一个下雨的下午，他发现自己置身于市场后面的一间小作坊里",
+                    "function": "主句（含时间状语和地点状语）"
+                },
+                {
+                    "en": "watching an old carpenter fit two pieces of oak together without a single nail",
+                    "zh": "看着一位老木匠不用一根钉子就把两块橡木拼合在一起",
+                    "function": "现在分词短语作伴随状语"
+                },
+                {
+                    "en": "The man had made the same joints for forty years",
+                    "zh": "这位老人做同样的榫接已经做了四十年",
+                    "function": "主句（主语 + 谓语 + 宾语 + 时间状语）"
+                },
+                {
+                    "en": "'A trade,' he told Harold, 'is not something you find.'",
+                    "zh": "“一门手艺，”他对哈罗德说，“不是你去找到的东西。”",
+                    "function": "直接引语（内含插入语和定语从句）"
+                },
+                {
+                    "en": "It is something you build, and the building takes time",
+                    "zh": "而是你去建造的东西，而建造需要时间",
+                    "function": "并列分句"
+                }
+            ],
+            "grammar_analysis": {
+                "points": [
+                    {
+                        "structure": "现在分词短语作伴随状语",
+                        "explanation": "现在分词（-ing 形式）可作状语，表示与主句谓语同时发生的伴随动作或状态。此处 watching... 说明 he found himself 之后同时在做的事，使描写连贯、有画面感，是叙事文常用的句式。",
+                        "example_sentence": "He found himself in a small workshop behind the market, watching an old carpenter fit two pieces of oak together.",
+                        "common_mistake": "❌ Walking into the workshop, the smell of oak was strong. → ✅ Walking into the workshop, he noticed the strong smell of oak.",
+                        "contrast": "现在分词作状语表主动、进行；过去分词（-ed）作状语表被动、完成，如 Seen from the hill, the town looks tiny。"
+                    }
+                ]
+            }
+        },
+        {
+            "en": "Harold took an apprenticeship at thirty-four, which was considered an absurd age. For the first six months he swept floors and sharpened blades, and he often wondered whether he had simply exchanged one restlessness for another. But slowly his hands learned what his mind could not be told: that skill arrives quietly, in small, unremarkable increments.",
+            "zh": "哈罗德三十四岁才开始当学徒，这在人们看来是个荒唐的年纪。头六个月里，他扫地、磨刀，常常怀疑自己不过是把一种不安分换成了另一种。然而他的双手慢慢学会了他的头脑无法被教会的东西：技艺是悄然而至的，靠的是微小而不起眼的积累。",
+            "vocabulary": [
+                {
+                    "word": "apprenticeship",
+                    "phonetic": "/əˈprentɪʃɪp/",
+                    "meaning": "n. 学徒期；学徒身份",
+                    "example": "She served a four-year apprenticeship with a master watchmaker.",
+                    "derivatives": "apprentice (n.) 学徒 → apprenticeship (n.) 学徒期 → apprentice (v.) 使当学徒；常搭配：serve an apprenticeship 当学徒、do an apprenticeship 做学徒"
+                },
+                {
+                    "word": "absurd",
+                    "phonetic": "/əbˈsɜːd/",
+                    "meaning": "adj. 荒唐的；荒谬可笑的",
+                    "example": "It seemed absurd to give up a secure salary for an uncertain craft.",
+                    "derivatives": "absurd (adj.) → absurdity (n.) 荒谬 → absurdly (adv.) 荒谬地；常搭配：an absurd idea 荒唐的想法、It is absurd that ... ……很荒唐"
+                },
+                {
+                    "word": "increment",
+                    "phonetic": "/ˈɪŋkrəmənt/",
+                    "meaning": "n. 增长；增量；（工资的）定期加薪",
+                    "example": "Progress came in small increments, almost invisible from one week to the next.",
+                    "derivatives": "increment (n.) → incremental (adj.) 逐渐增长的 → incrementally (adv.) 逐步地"
+                }
+            ],
+            "difficult_sentences": [
+                {
+                    "en": "But slowly his hands learned what his mind could not be told: that skill arrives quietly, in small, unremarkable increments.",
+                    "zh": "然而他的双手慢慢学会了他的头脑无法被教会的东西：技艺是悄然而至的，靠的是微小而不起眼的积累。",
+                    "grammar": "learned 后接 what 引导的宾语从句（what = the thing that，兼具连接与指代作用）；冒号之后的 that 从句进一步说明 what 所指的具体内容，属于补充性的同位说明。his mind could not be told 是定语从句，修饰 what，关系代词在从句中作主语。",
+                    "pattern": "learn what ... : that ... （学会……：即……）",
+                    "note": "what 引导名词性从句时不能换成 that，因为 what 在从句中充当成分（此处作 told 的宾语）。冒号在英文中用来引出解释或具体内容，正式写作中应慎用，但用于格言式表达很有力。"
+                }
+            ],
+            "chunks": [
+                {
+                    "en": "Harold took an apprenticeship at thirty-four",
+                    "zh": "哈罗德三十四岁开始当学徒",
+                    "function": "主句（主语 + 谓语 + 宾语 + 时间状语）"
+                },
+                {
+                    "en": "which was considered an absurd age",
+                    "zh": "这被认为是个荒唐的年纪",
+                    "function": "非限制性定语从句"
+                },
+                {
+                    "en": "For the first six months he swept floors and sharpened blades",
+                    "zh": "头六个月里，他扫地、磨刀",
+                    "function": "主句（含时间状语）"
+                },
+                {
+                    "en": "and he often wondered whether he had simply exchanged one restlessness for another",
+                    "zh": "他常常怀疑自己不过是把一种不安分换成了另一种",
+                    "function": "并列分句（含宾语从句）"
+                },
+                {
+                    "en": "that skill arrives quietly, in small, unremarkable increments",
+                    "zh": "技艺是悄然而至的，靠的是微小而不起眼的积累",
+                    "function": "同位性说明从句"
+                }
+            ],
+            "grammar_analysis": {
+                "points": [
+                    {
+                        "structure": "非限制性定语从句",
+                        "explanation": "which 引导非限制性定语从句，用逗号与主句隔开，补充说明前面整个事实（三十四岁才当学徒），而非限定先行词。这类从句常带有说话人的评论语气。",
+                        "example_sentence": "Harold took an apprenticeship at thirty-four, which was considered an absurd age.",
+                        "common_mistake": "❌ He took an apprenticeship at thirty-four, that was considered absurd. → ✅ He took an apprenticeship at thirty-four, which was considered absurd.",
+                        "contrast": "限制性定语从句（无逗号）界定先行词，不可省略；非限制性定语从句（有逗号）只作补充，且不能用 that 引导。"
+                    }
+                ]
+            }
+        },
+        {
+            "en": "He is now a cabinetmaker of some reputation. When young applicants ask him for advice, he gives them the same answer every time. 'Choose one thing,' he says, 'and stay long enough to become bored with it. Boredom is where craftsmanship begins.' It is not the sort of answer they expect, but it is the only one he trusts.",
+            "zh": "如今他已是小有名气的细木工。当年轻的求职者向他请教时，他每次都给出同样的回答。“选定一件事，”他说，“然后待得足够久，久到对它生厌。厌倦正是手艺开始的地方。”这不是他们期待的那种答案，却是他唯一相信的答案。",
+            "vocabulary": [
+                {
+                    "word": "reputation",
+                    "phonetic": "/ˌrepjuˈteɪʃn/",
+                    "meaning": "n. 名声；声誉",
+                    "example": "The little restaurant has a reputation for treating its staff well.",
+                    "derivatives": "reputation (n.) → repute (n.) 名声 → reputable (adj.) 声誉好的 → reputedly (adv.) 据说；常搭配：of some reputation 小有名气、have a reputation for 以……著称"
+                },
+                {
+                    "word": "applicant",
+                    "phonetic": "/ˈæplɪkənt/",
+                    "meaning": "n. 申请人；求职者",
+                    "example": "Only three applicants had any experience of working with wood.",
+                    "derivatives": "apply (v.) 申请 → application (n.) 申请（书） → applicant (n.) 申请人 → applicable (adj.) 适用的"
+                },
+                {
+                    "word": "craftsmanship",
+                    "phonetic": "/ˈkrɑːftsmənʃɪp/",
+                    "meaning": "n. 手艺；精湛的技艺",
+                    "example": "The desk is plain, but its craftsmanship is beyond question.",
+                    "derivatives": "craft (n.) 手艺 → craftsman (n.) 手艺人 → craftsmanship (n.) 技艺 → crafted (adj.) 精心制作的"
+                }
+            ],
+            "difficult_sentences": [
+                {
+                    "en": "It is not the sort of answer they expect, but it is the only one he trusts.",
+                    "zh": "这不是他们期待的那种答案，却是他唯一相信的答案。",
+                    "grammar": "由 but 连接的并列句。they expect 和 he trusts 都是省略了关系代词 that/which 的定语从句，分别修饰 the sort of answer 和 the only one；关系代词在从句中作宾语，故可省略。两个分句结构对称，形成对照，语气干净有力。",
+                    "pattern": "It is not the sort of ... (that) sb. expect(s), but it is the only one (that) sb. trust(s). （这不是……所期待的那种……，却是……唯一相信的。）",
+                    "note": "先行词被 the only、the first、最高级等修饰时，定语从句通常用 that 而不用 which；关系代词作宾语时一般可省略。写作中善用这种“否定 + but + 肯定”的对称句，能使结论掷地有声。"
+                }
+            ],
+            "chunks": [
+                {
+                    "en": "He is now a cabinetmaker of some reputation",
+                    "zh": "如今他已是小有名气的细木工",
+                    "function": "主句（主语 + 系动词 + 表语）"
+                },
+                {
+                    "en": "When young applicants ask him for advice",
+                    "zh": "当年轻的求职者向他请教时",
+                    "function": "时间状语从句"
+                },
+                {
+                    "en": "he gives them the same answer every time",
+                    "zh": "他每次都给出同样的回答",
+                    "function": "主句（主语 + 谓语 + 双宾语 + 状语）"
+                },
+                {
+                    "en": "'Choose one thing,' he says, 'and stay long enough to become bored with it.'",
+                    "zh": "“选定一件事，”他说，“然后待得足够久，久到对它生厌。”",
+                    "function": "直接引语（祈使句 + 插入语）"
+                },
+                {
+                    "en": "It is not the sort of answer they expect, but it is the only one he trusts",
+                    "zh": "这不是他们期待的那种答案，却是他唯一相信的答案",
+                    "function": "并列主句（含省略关系代词的定语从句）"
+                }
+            ],
+            "grammar_analysis": {
+                "points": [
+                    {
+                        "structure": "省略关系代词的定语从句",
+                        "explanation": "关系代词在定语从句中作宾语时可以省略，句子意义不受影响。本段 the sort of answer (that) they expect 与 the only one (that) he trusts 均属此类，省略后行文更紧凑，也更符合口语化的格言语气。",
+                        "example_sentence": "It is not the sort of answer they expect, but it is the only one he trusts.",
+                        "common_mistake": "❌ It is not the sort of answer what they expect. → ✅ It is not the sort of answer (that) they expect.",
+                        "contrast": "关系代词作主语时不可省略，如 the answer that surprised us；作宾语时可省略。另注意 what 不能引导定语从句，因为它本身已包含先行词。"
                     }
                 ]
             }
