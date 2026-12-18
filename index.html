@@ -768,6 +768,9 @@ input, textarea, select {
 // 多源数据加载（国内访问 GitHub CDN 不稳定，依次尝试多个源）
 
 const EMBEDDED_DATES_MAP = {
+  "2026-12-19": [
+    {"id":"2026-12-19","title":"A City Built on Water","titleZh":"建在水上的城市"}
+  ],
   "2026-12-04": [
     {"id":"2026-12-04","title":"The Trade That Takes Time","titleZh":"需要时间打磨的手艺"}
   ],
@@ -965,7 +968,8 @@ const EMBEDDED_ARTICLE_IDS = [
     "2026-11-03",
     "2026-11-05",
     "2026-11-14",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-19"
   ];
 
 // ===== 嵌入式全部文章数据（零网络请求，即时加载） =====
@@ -14540,6 +14544,310 @@ const EMBEDDED_ARTICLES = {
                         "example_sentence": "It is not the sort of answer they expect, but it is the only one he trusts.",
                         "common_mistake": "❌ It is not the sort of answer what they expect. → ✅ It is not the sort of answer (that) they expect.",
                         "contrast": "关系代词作主语时不可省略，如 the answer that surprised us；作宾语时可省略。另注意 what 不能引导定语从句，因为它本身已包含先行词。"
+                    }
+                ]
+            }
+        }
+    ]
+},
+  "2026-12-19": {
+    "date": "2026-12-19",
+    "title": "A City Built on Water",
+    "titleZh": "建在水上的城市",
+    "url": "",
+    "paragraphs": [
+        {
+            "en": "Venice, as everyone knows, is a city built upon water. When I stepped out of the station, I found it hard to believe that no motor cars had ever been allowed in its streets. Instead of buses and taxis, narrow boats moved silently along the canals, and the façades of old palaces rose directly out of the green water.",
+            "zh": "众所周知，威尼斯是一座建在水上的城市。当我走出车站时，我简直不敢相信，这座城市的街道上竟从未允许汽车通行。代替公共汽车和出租车的，是一条条在运河中静静滑行的小船；古老宫殿的正面，直接从碧绿的水中拔地而起。",
+            "vocabulary": [
+                {
+                    "word": "canal",
+                    "phonetic": "/kəˈnæl/",
+                    "meaning": "n. 运河；水道",
+                    "example": "A narrow canal runs between the two rows of old houses.",
+                    "derivatives": "canal (n.) → canalize (v.) 开凿运河；常见搭配 the Grand Canal 大运河、a canal boat 运河船"
+                },
+                {
+                    "word": "façade",
+                    "phonetic": "/fəˈsɑːd/",
+                    "meaning": "n. （建筑物的）正面；外观",
+                    "example": "The façade of the cathedral is covered with delicate carvings.",
+                    "derivatives": "façade (n.) → 常见搭配 an ornate façade 华丽的正面、a façade of respectability 体面的表面（比喻用法）"
+                },
+                {
+                    "word": "allow",
+                    "phonetic": "/əˈlaʊ/",
+                    "meaning": "v. 允许，准许；容许",
+                    "example": "Photography is not allowed inside the museum.",
+                    "derivatives": "allow (v.) → allowance (n.) 津贴 → allowable (adj.) 可允许的 → allow of 容许（较正式）"
+                }
+            ],
+            "difficult_sentences": [
+                {
+                    "en": "When I stepped out of the station, I found it hard to believe that no motor cars had ever been allowed in its streets.",
+                    "zh": "当我走出车站时，我简直不敢相信，这座城市的街道上竟从未允许汽车通行。",
+                    "grammar": "时间状语从句 + 主句。主句中 it 是形式宾语，hard 是宾语补足语，真正的宾语是 that 引导的名词性从句；从句用过去完成时被动语态（had been allowed），表示这一事实先于“我走出车站”并一直延续至今。",
+                    "pattern": "find / think / consider + it + adj. + to do / that 从句（形式宾语结构）",
+                    "note": "it 绝不可省：❌ I found hard to believe that... → ✅ I found it hard to believe that...。此结构在书面语中十分常见，比直接说 I could hardly believe 更委婉、更有层次。"
+                }
+            ],
+            "chunks": [
+                {
+                    "en": "Venice, as everyone knows,",
+                    "zh": "威尼斯，众所周知，",
+                    "function": "主语 + 插入语（as 引导的非限制性定语从句）"
+                },
+                {
+                    "en": "is a city built upon water",
+                    "zh": "是一座建在水上的城市",
+                    "function": "谓语 + 表语（含过去分词短语作后置定语）"
+                },
+                {
+                    "en": "When I stepped out of the station",
+                    "zh": "当我走出车站时",
+                    "function": "时间状语从句"
+                },
+                {
+                    "en": "I found it hard to believe that no motor cars had ever been allowed in its streets",
+                    "zh": "我简直不敢相信，这座城市的街道上从未允许汽车通行",
+                    "function": "主句（形式宾语 it + 宾补 hard + 真正宾语 that 从句）"
+                },
+                {
+                    "en": "Instead of buses and taxis,",
+                    "zh": "代替公共汽车和出租车的，",
+                    "function": "介词短语作状语"
+                }
+            ],
+            "grammar_analysis": {
+                "points": [
+                    {
+                        "structure": "形式宾语 it（find it + adj. + to do / that 从句）",
+                        "explanation": "当真正的宾语是不定式或 that 从句时，英语习惯先用 it 占位，把长宾语移到后面，使句子重心稳定。it 本身没有意义，不能译成“它”。",
+                        "example_sentence": "When I stepped out of the station, I found it hard to believe that no motor cars had ever been allowed in its streets.",
+                        "common_mistake": "❌ I found very difficult to believe the news. → ✅ I found it very difficult to believe the news.",
+                        "contrast": "find it hard to do 与 find that it is hard to do 意思相近，但前者更简洁；think it necessary that... 则偏书面正式，口语常用 think it's necessary to..."
+                    }
+                ]
+            }
+        },
+        {
+            "en": "Taking a gondola is not merely a tourist's amusement. As our boatman steered us through the side canals, he explained that Venetians still greet one another on foot, since a boat cannot easily stop. The silence was broken only by the splash of oars, and I understood why he so proudly called the lagoon his home.",
+            "zh": "乘坐贡多拉并不仅仅是一项游客的消遣。当船夫撑着船，带我们穿过一条条小运河时，他解释说，威尼斯人仍然步行相遇、相互问候，因为船不容易随时停下。四周的寂静，只有船桨溅起的水声将其打破；我明白了他为何如此自豪地称这片泻湖为家。",
+            "vocabulary": [
+                {
+                    "word": "steer",
+                    "phonetic": "/stɪə(r)/",
+                    "meaning": "v. 驾驶；掌舵；引导",
+                    "example": "He steered the little boat carefully between the wooden posts.",
+                    "derivatives": "steer (v.) → steering (n.) 操舵 → steersman (n.) 舵手；常见搭配 steer clear of 避开、steer sb through 引某人渡过"
+                },
+                {
+                    "word": "merely",
+                    "phonetic": "/ˈmɪəli/",
+                    "meaning": "adv. 仅仅，只不过",
+                    "example": "The remark was meant merely as a joke.",
+                    "derivatives": "mere (adj.) 仅仅的 → merely (adv.) → merest (adj. 最高级) 最微不足道的；not merely ... but also ... 不仅……而且……"
+                },
+                {
+                    "word": "lagoon",
+                    "phonetic": "/ləˈɡuːn/",
+                    "meaning": "n. 泻湖，环礁湖",
+                    "example": "The island is protected by a shallow lagoon.",
+                    "derivatives": "lagoon (n.) → 常见搭配 a shallow lagoon 浅泻湖、a coral lagoon 珊瑚礁湖、the Venetian lagoon 威尼斯泻湖"
+                }
+            ],
+            "difficult_sentences": [
+                {
+                    "en": "As our boatman steered us through the side canals, he explained that Venetians still greet one another on foot, since a boat cannot easily stop.",
+                    "zh": "当船夫撑着船带我们穿过一条条小运河时，他解释说，威尼斯人仍然步行相遇、相互问候，因为船不容易随时停下。",
+                    "grammar": "As 引导时间状语从句（表示“当……时”，与主句动作同时发生）；主句谓语 explained 后接 that 宾语从句；since 引导原因状语从句，语气为“既然、因为”，比 because 轻。",
+                    "pattern": "As + 从句, 主句 + that 宾语从句 + since 原因从句",
+                    "note": "as 表时间时强调两个动作并行推进，常译作“随着、当……的时候”；此处不可换成 when 以外的连词而不伤句意，但 since 表原因不可换为 for（for 为并列连词，需另起分句）。"
+                }
+            ],
+            "chunks": [
+                {
+                    "en": "Taking a gondola",
+                    "zh": "乘坐贡多拉",
+                    "function": "动名词短语作主语"
+                },
+                {
+                    "en": "is not merely a tourist's amusement",
+                    "zh": "并不仅仅是一项游客的消遣",
+                    "function": "谓语（系动词）+ 表语"
+                },
+                {
+                    "en": "As our boatman steered us through the side canals",
+                    "zh": "当船夫撑着船带我们穿过一条条小运河时",
+                    "function": "时间状语从句"
+                },
+                {
+                    "en": "he explained that Venetians still greet one another on foot",
+                    "zh": "他解释说，威尼斯人仍然步行相遇、相互问候",
+                    "function": "主句 + 宾语从句"
+                },
+                {
+                    "en": "since a boat cannot easily stop",
+                    "zh": "因为船不容易随时停下",
+                    "function": "原因状语从句"
+                }
+            ],
+            "grammar_analysis": {
+                "points": [
+                    {
+                        "structure": "动名词短语作主语",
+                        "explanation": "动词作主语时必须名词化，用动名词（-ing）或不定式；动名词更常表示一般性、习惯性的行为或一件事本身。此处 Taking a gondola 指“乘坐贡多拉这件事”，谓语用单数。",
+                        "example_sentence": "Taking a gondola is not merely a tourist's amusement.",
+                        "common_mistake": "❌ Take a gondola is a pleasure. → ✅ Taking a gondola is a pleasure.／❌ Taking a gondola are... → ✅ Taking a gondola is...",
+                        "contrast": "动名词作主语多指一般事实（Swimming is good for you.）；不定式作主语多指具体一次动作（To swim across the river would be dangerous.），且不定式主语常后置：It is dangerous to swim across the river."
+                    }
+                ]
+            }
+        },
+        {
+            "en": "Evening brought another lesson in local custom. In Venice, as in much of Italy, dinner is a slow affair, and nobody hurries you from the table. We were puzzled when the waiter refused to bring the bill until we asked for it; later a friend explained that in Italy this is a mark of courtesy, not of neglect.",
+            "zh": "傍晚时分，我又上了一堂关于当地风俗的课。在威尼斯，如同在意大利许多地方一样，晚餐是一件慢慢来的事，没有人催你离席。服务员不肯主动送账单，非要我们开口索要，这让我们颇感困惑；后来一位朋友解释说，在意大利，这是礼貌的表示，而非怠慢。",
+            "vocabulary": [
+                {
+                    "word": "affair",
+                    "phonetic": "/əˈfeə(r)/",
+                    "meaning": "n. 事情；事务；事件",
+                    "example": "The wedding was a quiet family affair.",
+                    "derivatives": "affair (n.) → affairs (pl.) 事务、业务；常见搭配 a slow affair 慢条斯理的事、world affairs 国际事务、a private affair 私事"
+                },
+                {
+                    "word": "courtesy",
+                    "phonetic": "/ˈkɜːtəsi/",
+                    "meaning": "n. 礼貌；殷勤；客气的举动",
+                    "example": "It is a matter of common courtesy to thank your host.",
+                    "derivatives": "courteous (adj.) 有礼貌的 → courteously (adv.) → courtesy (n.)；搭配 by courtesy of 承……的好意、a mark of courtesy 礼貌的表示"
+                },
+                {
+                    "word": "puzzle",
+                    "phonetic": "/ˈpʌzl/",
+                    "meaning": "v. 使困惑；n. 谜，难题",
+                    "example": "His sudden silence puzzled everyone at the table.",
+                    "derivatives": "puzzle (v./n.) → puzzled (adj.) 感到困惑的 → puzzling (adj.) 令人困惑的 → puzzlement (n.) 困惑"
+                }
+            ],
+            "difficult_sentences": [
+                {
+                    "en": "We were puzzled when the waiter refused to bring the bill until we asked for it; later a friend explained that in Italy this is a mark of courtesy, not of neglect.",
+                    "zh": "服务员不肯主动送账单，非要我们开口索要，这让我们颇感困惑；后来一位朋友解释说，在意大利，这是礼貌的表示，而非怠慢。",
+                    "grammar": "分号连接两个并列分句。前一分句为主句 + when 时间状语从句，从句中 refuse to do 后接 until 引导的时间状语从句（not...until 的变体：refused to...until...）；后一分句 explain 后接 that 宾语从句，句末 not of neglect 是省略结构，与 a mark of courtesy 并列，省略了 a mark。",
+                    "pattern": "not A, but B／A, not B（省略式对比结构：a mark of courtesy, not of neglect）",
+                    "note": "省略时必须保留介词 of，否则与前面的 a mark of 脱节：❌ a mark of courtesy, not neglect → ✅ a mark of courtesy, not of neglect。分号在这里比句号更紧凑，表示前后两句逻辑上的紧密衔接。"
+                }
+            ],
+            "chunks": [
+                {
+                    "en": "Evening brought another lesson in local custom",
+                    "zh": "傍晚时分，我又上了一堂关于当地风俗的课",
+                    "function": "主句（主语 + 谓语 + 宾语）"
+                },
+                {
+                    "en": "In Venice, as in much of Italy,",
+                    "zh": "在威尼斯，如同在意大利许多地方一样，",
+                    "function": "地点状语 + 插入语（as 引导的省略比较结构）"
+                },
+                {
+                    "en": "dinner is a slow affair, and nobody hurries you from the table",
+                    "zh": "晚餐是一件慢慢来的事，没有人催你离席",
+                    "function": "并列分句（系表结构 + 主谓宾结构）"
+                },
+                {
+                    "en": "We were puzzled when the waiter refused to bring the bill until we asked for it",
+                    "zh": "服务员非要我们开口索要才肯送账单，这让我们颇感困惑",
+                    "function": "主句 + 时间状语从句（内含 until 从句）"
+                },
+                {
+                    "en": "later a friend explained that in Italy this is a mark of courtesy, not of neglect",
+                    "zh": "后来一位朋友解释说，在意大利，这是礼貌的表示，而非怠慢",
+                    "function": "时间状语 + 主句 + 宾语从句"
+                }
+            ],
+            "grammar_analysis": {
+                "points": [
+                    {
+                        "structure": "省略式对比结构（A, not B）",
+                        "explanation": "英语常用“, not + 对应成分”在句末追加否定对比，省略与前项重复的名词或动词，只保留必要的介词或助动词，使句子简洁而有力。",
+                        "example_sentence": "In Italy this is a mark of courtesy, not of neglect.",
+                        "common_mistake": "❌ This is a mark of courtesy, not neglect. → ✅ This is a mark of courtesy, not of neglect.",
+                        "contrast": "not A but B 强调“不是A而是B”，重心在B；A, not B 则是先肯定A，再补充否定B，语气更委婉，常见于解释、说明性文字。"
+                    }
+                ]
+            }
+        },
+        {
+            "en": "On my last morning I stood on the Rialto Bridge and watched the city wake. Travel, I have come to think, does not so much teach us that other people live differently as remind us how much we share. We had gone to see a famous landmark; we came away with a quiet respect for a way of life that has learned to live with water.",
+            "zh": "最后一个清晨，我站在里亚托桥上，看着这座城渐渐苏醒。我渐渐觉得，旅行与其说是告诉我们别人的生活多么不同，不如说是提醒我们彼此共有多少相似。我们本是去看一处名胜，离去时却带走了对一种生活方式的默默敬意——那种早已学会与水共处的生活。",
+            "vocabulary": [
+                {
+                    "word": "landmark",
+                    "phonetic": "/ˈlændmɑːk/",
+                    "meaning": "n. 地标；名胜；里程碑（事件）",
+                    "example": "The clock tower is the most famous landmark in the old town.",
+                    "derivatives": "land + mark（复合词）→ 常见搭配 a historic landmark 历史名胜、a landmark decision 划时代的决定"
+                },
+                {
+                    "word": "not so much ... as ...",
+                    "phonetic": "/nɒt səʊ mʌtʃ ... æz/",
+                    "meaning": "phr. 与其说……不如说……",
+                    "example": "He was not so much angry as disappointed.",
+                    "derivatives": "变体：more B than A（He was more disappointed than angry）；口语亦作 not so much A as B 引导从句或名词短语"
+                },
+                {
+                    "word": "come away with",
+                    "phonetic": "/kʌm əˈweɪ wɪð/",
+                    "meaning": "phr. 带着（印象、结论、收获）离开",
+                    "example": "We came away with the impression that the museum was badly run.",
+                    "derivatives": "come away (phr. v.) 离开 → come away with 获得 → come away empty-handed 一无所获地离开"
+                }
+            ],
+            "difficult_sentences": [
+                {
+                    "en": "Travel, I have come to think, does not so much teach us that other people live differently as remind us how much we share.",
+                    "zh": "我渐渐觉得，旅行与其说是告诉我们别人的生活多么不同，不如说是提醒我们彼此共有多少相似。",
+                    "grammar": "句中 I have come to think 是插入语，置于主语 Travel 与谓语 does 之间，不改变主谓一致；谓语部分由 not so much ... as ... 连接两个并列动词 teach 与 remind，其后分别接 that 宾语从句和 how much 引导的宾语从句。",
+                    "pattern": "主语 + not so much + do A + as + do B（与其说A，不如说B）",
+                    "note": "主谓一致仍由主语 Travel 决定，插入语不参与：❌ Travel, I have come to think, do not... → ✅ Travel, I have come to think, does not...。写作时用插入语可使论断显得从容、有思考过程，是议论文常见笔法。"
+                }
+            ],
+            "chunks": [
+                {
+                    "en": "On my last morning",
+                    "zh": "最后一个清晨",
+                    "function": "时间状语"
+                },
+                {
+                    "en": "I stood on the Rialto Bridge and watched the city wake",
+                    "zh": "我站在里亚托桥上，看着这座城渐渐苏醒",
+                    "function": "主句（并列谓语；wake 为不带 to 的不定式作宾补）"
+                },
+                {
+                    "en": "Travel, I have come to think, does not so much teach us that other people live differently",
+                    "zh": "我渐渐觉得，旅行与其说是告诉我们别人的生活多么不同",
+                    "function": "主语 + 插入语 + 谓语 + 宾语从句"
+                },
+                {
+                    "en": "as remind us how much we share",
+                    "zh": "不如说是提醒我们彼此共有多少相似",
+                    "function": "as 引导的并列对比成分 + 宾语从句"
+                },
+                {
+                    "en": "a quiet respect for a way of life that has learned to live with water",
+                    "zh": "对一种早已学会与水共处的生活方式的默默敬意",
+                    "function": "介词宾语（含 that 引导的定语从句）"
+                }
+            ],
+            "grammar_analysis": {
+                "points": [
+                    {
+                        "structure": "插入语（parenthesis）与主谓一致",
+                        "explanation": "I have come to think / I believe / it seems to me 等插入语可置于主语与谓语之间，用逗号隔开，功能是表明说话人的态度或思考过程；它不充当句子成分，因此谓语形式仍由主句主语决定。",
+                        "example_sentence": "Travel, I have come to think, does not so much teach us that other people live differently as remind us how much we share.",
+                        "common_mistake": "❌ Travel, I have come to think, do not teach us much. → ✅ Travel, I have come to think, does not teach us much.",
+                        "contrast": "not so much A as B 与 more B than A 同义，前者多接动词或从句，语气较含蓄；后者多接形容词或名词（more clever than wise 聪明而不明智），更简洁直接。"
                     }
                 ]
             }
